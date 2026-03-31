@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventMaster</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="#" method="post" id="formCadastro">
+        <h2>Cadastro do usuário</h2>
+        <p>Limpe os campos pressionando ESC</p>
+
+        <fieldset>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+        </fieldset>
+
+        <fieldset>
+            <label for="email">Email:</label>
+            <input type= "email" id="email" name="email" placeholder="Digite seu email">
+        </fieldset>
+
+        <fieldset>
+            <label for="telefone">Telefone:</label>
+            <input type="number" id="telefone" name="telefone" placeholder="Digite seu telefone">
+        </fieldset>
+
+        <fieldset>
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" placeholder="Digite sua idade">
+        </fieldset>
+
+        <fieldset>
+            <label for="cpf">CPF:</label>
+            <input type="cpf" id="cpf" name="cpf" placeholder="Digite seu CPF">
+        </fieldset>
+
+        <button type="submit" id="btnCadastrar">Cadastrar</button>
+    </form>
+
+    <ul id="lista"></ul>
+</body>
+<script src="script.js"></script>
+</html>
