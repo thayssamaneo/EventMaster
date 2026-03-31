@@ -2,3 +2,168 @@ body.darkMode {
     background-color: black;
     color: white;
 }
+
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 20px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.darkMode #formCadastro {
+    background-color: #1e1e1e;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
+body.darkMode fieldset {
+    border-color: #444;
+}
+
+body.darkMode input {
+    background-color: #333;
+    color: white;
+    border-color: #555;
+}
+
+/* Formulário */
+#formCadastro {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #2c3e50;
+}
+
+body.darkMode h2 {
+    color: #fff;
+}
+
+p {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* Campos de Input */
+fieldset {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 0.85rem;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #3498db;
+}
+
+/* Botões */
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: transform 0.1s, opacity 0.2s;
+}
+
+#btnCadastrar {
+    background-color: #2ebacc;
+    color: white;
+}
+
+#btnCadastrar:hover {
+    background-color: #2793ae;
+}
+
+.btnRemove {
+    background-color: #e74c3c;
+    color: white;
+    width: auto;
+    padding: 5px 10px;
+    font-size: 0.8rem;
+    margin-left: 15px;
+}
+
+.btnRemove:hover {
+    background-color: #c0392b;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Lista de Convidados */
+#lista {
+    list-style: none;
+    width: 100%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+#lista li {
+    background-color: #fff;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    word-break: break-all;
+}
+
+body.darkMode #lista li {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+}
+
+/* Mensagem de Feedback */
+#mensagem {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* Ajuste do Checkbox (Chave DarkMode) */
+#darkmode {
+    cursor: pointer;
+    transform: scale(1.5);
+    z-index: 1000;
+}
